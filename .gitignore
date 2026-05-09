@@ -1,0 +1,12 @@
+﻿# Visual Studio files - do not upload these
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Test results
+TestResults/
+
+# Mac junk file
+.DS_Store
