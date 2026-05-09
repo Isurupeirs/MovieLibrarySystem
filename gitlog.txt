@@ -1,0 +1,2 @@
+﻿* de6a7ad Add SearchTests, SortTests and BorrowReturnTests - 25 unit tests total
+* 540026d Initial commit: Movie Library System with WPF NET9 project structure
