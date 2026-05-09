@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36310.24 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieLibrarySystem", "MovieLibrarySystem\MovieLibrarySystem.csproj", "{A68EA1EB-7112-4F0B-871C-74028C7C8D14}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieLibrarySystem.Tests", "MovieLibrarySystem.Tests\MovieLibrarySystem.Tests.csproj", "{E13EA69A-E59C-4798-A9A2-FA626FB4DD61}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{A68EA1EB-7112-4F0B-871C-74028C7C8D14}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A68EA1EB-7112-4F0B-871C-74028C7C8D14}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A68EA1EB-7112-4F0B-871C-74028C7C8D14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E13EA69A-E59C-4798-A9A2-FA626FB4DD61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E13EA69A-E59C-4798-A9A2-FA626FB4DD61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E13EA69A-E59C-4798-A9A2-FA626FB4DD61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E13EA69A-E59C-4798-A9A2-FA626FB4DD61}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
