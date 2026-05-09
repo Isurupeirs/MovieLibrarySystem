@@ -1,9 +1,9 @@
 ﻿# Movie Library Management System
 
 **D201 Advanced Programming — Assessment 1**
-**Student:** Your Full Name
-**Lecturer:** Shawn Rasheed
-**Due Date:** 5th May
+
+**Student:** Isuru Peiris
+
 
 ---
 
